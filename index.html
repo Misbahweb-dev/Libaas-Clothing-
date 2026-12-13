@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+// ===== APNA WHATSAPP NUMBER YAHAN LIKHEIN, jaise "03001234567" =====
+const MY_WHATSAPP = "03000000000";
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libaas - Men and Women Clothing</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip">Cash on Delivery. All over Pakistan. Delivery Rs. 300</div>
+<header><button onclick="toggleMenu()" aria-label="Menu">☰</button><h2>Libaas</h2><button onclick="openCart()">Cart (<span id="count">0</span>)</button></header>
+<nav id="menu"></nav>
+<section class="hero"><h1>Welcome to Libaas</h1><p>Style for men and women, delivered to your door.</p><button onclick="show('all')">Shop now</button></section>
+<div class="cats" id="cats"></div>
+<div class="title"><h1 id="heading">All Products</h1></div>
+<main class="grid" id="grid"></main>
+<section class="reviews">
+<h2>Customer Reviews</h2>
+<div id="revs"></div>
+<input id="rname" placeholder="Your name">
+<select id="stars" aria-label="Rating"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select>
+<textarea id="rtext" rows="3" placeholder="Write your review"></textarea>
+<p id="rmsg" role="alert"></p>
+<button class="main" onclick="sendReview()">Submit review</button>
+</section>
+<a class="wa" id="wa" target="_blank">WhatsApp Contact</a>
+<div id="panel"><div id="box"></div></div>
+
+<script src="photos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
